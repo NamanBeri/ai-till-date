@@ -7,6 +7,4 @@ tags:
   - hardware
 ---
 
-# Hardware-Connected AI Models
-
 This section collects chapters about AI models connected to or running on hardware.

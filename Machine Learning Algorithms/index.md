@@ -7,6 +7,4 @@ tags:
   - algorithms
 ---
 
-# Machine Learning Algorithms
-
 This section collects chapters about foundational and historic machine-learning algorithms.

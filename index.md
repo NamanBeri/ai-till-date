@@ -8,8 +8,6 @@ tags:
   - machine-learning
 ---
 
-# AI Till Date: A Code-Free Guide to the Hidden World of AI
-
 A continuously updated, code-free guide to the history and ideas of artificial intelligence, from foundational machine-learning algorithms to modern AI architectures.
 
 By Naman Beri

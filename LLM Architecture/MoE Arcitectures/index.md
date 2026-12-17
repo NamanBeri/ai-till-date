@@ -9,6 +9,4 @@ tags:
   - mixture-of-experts
 ---
 
-# Mixture-of-Experts (MoE) Architectures
-
 This section collects chapters about mixture-of-experts models and architectures.

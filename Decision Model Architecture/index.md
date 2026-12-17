@@ -7,6 +7,4 @@ tags:
   - decision-making
 ---
 
-# Decision Model Architecture
-
 This section collects chapters about AI architectures for decision-making.

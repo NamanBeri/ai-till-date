@@ -7,6 +7,4 @@ tags:
   - computer-vision
 ---
 
-# Vision Model Architecture
-
 This section collects chapters about AI architectures for image and video understanding.
