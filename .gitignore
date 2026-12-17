@@ -1,0 +1,8 @@
+.obsidian/
+.quartz/
+node_modules/
+public/
+private/
+templates/
+Thumbs.db
+.DS_Store

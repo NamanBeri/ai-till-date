@@ -1,0 +1,4 @@
+extends: default
+configuration:
+  pageTitle: "AI Till Date: A Code-Free Guide to the Hidden World of AI"
+  baseUrl: namanberi.github.io/ai-till-date
