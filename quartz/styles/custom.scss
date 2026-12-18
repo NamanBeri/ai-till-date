@@ -17,10 +17,13 @@
 }
 
 :root[reader-mode="on"] .page > #quartz-body .center {
+  box-sizing: border-box;
   max-width: 80rem;
   min-width: 0;
   margin-left: 0;
   margin-right: auto;
+  padding-left: clamp(1rem, 3vw, 2.5rem);
+  padding-right: clamp(1rem, 3vw, 2.5rem);
 }
 
 :root[reader-mode="on"] .readermode {
@@ -33,4 +36,24 @@
   border: 1px solid var(--lightgray);
   border-radius: 50%;
   background: var(--light);
+}
+
+.sidebar.right > .toc {
+  flex: 1 1 14rem;
+  min-height: 14rem;
+}
+
+.sidebar.right > .toc:has(button.toc-header.collapsed) {
+  flex: 0 0 auto;
+  min-height: 1.4rem;
+}
+
+.sidebar.right > .graph {
+  flex: 0 0 auto;
+}
+
+.sidebar.right > .graph > .graph-outer {
+  height: 10rem;
+  min-height: 8rem;
+  max-height: 55vh;
 }
