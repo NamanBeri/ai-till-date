@@ -5,6 +5,7 @@ created: 2026-12-17
 last updated: 2026-12-17
 tags:
 ---
+### A continuously updated, code-free guide to artificial intelligence, from foundational machine-learning algorithms to modern AI architectures.
 # [[About the Author|Book By Naman Beri]]
 
 ## Explore the book
