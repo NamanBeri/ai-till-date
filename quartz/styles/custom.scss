@@ -1,0 +1,36 @@
+:root[reader-mode="on"] .page {
+  max-width: none;
+  margin: 0;
+}
+
+:root[reader-mode="on"] .page > #quartz-body {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "grid-header"
+    "grid-center"
+    "grid-footer";
+}
+
+:root[reader-mode="on"] .page > #quartz-body .sidebar {
+  display: none;
+}
+
+:root[reader-mode="on"] .page > #quartz-body .center {
+  max-width: 80rem;
+  min-width: 0;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+:root[reader-mode="on"] .readermode {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 20;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 50%;
+  background: var(--light);
+}

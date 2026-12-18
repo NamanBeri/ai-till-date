@@ -2,3 +2,16 @@ extends: default
 configuration:
   pageTitle: "AI Till Date: A Code-Free Guide to the Hidden World of AI"
   baseUrl: namanberi.github.io/ai-till-date
+plugins:
+  - source: "@quartz-community/table-of-contents"
+    layout:
+      position: right
+      priority: 10
+  - source: "@quartz-community/graph"
+    layout:
+      position: right
+      priority: 20
+  - source: "@quartz-community/reader-mode"
+    layout:
+      position: header
+      priority: 10
