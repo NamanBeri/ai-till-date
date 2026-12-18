@@ -10,7 +10,7 @@ Its like reading a ***Question-Answer Booklet*** - you give computer examples wi
 This is the most used concept in the training of Modern AI models. 
 
 Types of Supervised Learning models
-- [[Classification models|classification]]
+- [[Classification models|Classification]]
 - [[Regression models|Regression]]
 
 
