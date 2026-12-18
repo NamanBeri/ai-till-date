@@ -11,7 +11,7 @@ Its like reading a *Question Answer Booklet* - you give computer examples with t
 This is the most used concept in the training of Modern AI models. 
 
 Types of Supervised Learning models
-- [[classification]]
-- [Regression]
+- [[Classification models|classification]]
+- [|Regression]
 
 
