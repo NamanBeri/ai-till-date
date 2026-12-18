@@ -12,4 +12,4 @@ Example -: Which Email is Spam or not?, or Looking at a Bone in a Xray and categ
 
 ### Types of Classification Models
 - Logistic regression
-		
+	

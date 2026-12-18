@@ -13,6 +13,14 @@ Simply Making a *Machine Learn* by itself using **Data**. In standard programing
 
 ## Chapters
 
+### Data Preprocessing
+
+- [[Feature scaling|Feature scaling]]
+- [[Feature selection methods|Feature selection methods]]
+- [[Dimensionality reduction|Dimensionality reduction]]
+
+### Models Training
+
 - [[Supervised Learning|Supervised Learning]]
 - [[Unsupervised Learning]]
 - [[Reinforcement Learning]]
