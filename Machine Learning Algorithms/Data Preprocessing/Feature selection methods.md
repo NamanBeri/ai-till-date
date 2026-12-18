@@ -54,4 +54,5 @@ Instead of removing some feature - we combine some features to reduce no. of fea
 ### Feature Selection using models (Decision Tree, Random Forest, Gradient Boost, XGBoost)
 ## Hybrid Methods
 
-### 
+### Filter + Wrapper
+### Filter + Embedded
