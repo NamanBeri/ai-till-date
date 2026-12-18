@@ -9,3 +9,38 @@ A feature is simply a measurable quantity or a characteristic of data. For examp
 
 What is feature selection?
 Feature selection is the process of determining which **features are most important and useful**, and removing the remaining features. 
+
+Why do we need feature selection? 
+1. It improves model performance 
+2. reduces overfitting
+3. decreases training time
+4. reduces complexity
+5. enhances interpretability. 
+
+4 Major Types
+## Filter Methods
+
+Filter out the best features according to statistical techniques, without training a machine learning model.
+
+### Variance Threshold
+### Correlation
+
+### Chi-Square test
+### ANOVA test
+### Mutual Information
+### Information Gain
+### Spearman Correlation 
+## Wrapper Methods
+
+Take multiple different subsets of data and train different models and find which subset performs best.
+
+### Forward selection
+### Backward elimination
+
+### Recursive feature elimination
+
+
+
+## Embedded Methods
+
+## Hybrid Methods
