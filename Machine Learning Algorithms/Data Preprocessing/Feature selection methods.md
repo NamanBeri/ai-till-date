@@ -38,7 +38,9 @@ Take multiple different subsets of data and train different models and find whic
 ### Backward elimination
 
 ### Recursive feature elimination
+### Recursive feature elimination with cross validation
 
+### Exhaustive Feature Selection
 
 
 ## Embedded Methods
