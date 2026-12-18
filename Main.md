@@ -2,7 +2,7 @@
 title: "AI Till Date: A Code-Free Guide to the Hidden World of AI"
 description: A continuously updated, code-free guide to artificial intelligence, from foundational machine-learning algorithms to modern AI architectures.
 created: 2026-12-17
-published: 2026-12-17
+last updated: 2026-12-17
 tags:
 ---
 # [[About the Author|Book By Naman Beri]]

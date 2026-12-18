@@ -13,4 +13,7 @@ Simply Making a *Machine Learn* by itself using **Data**. In standard programing
 
 ## Chapters
 
-- [[|Supervised Learning]]
+- [[Supervised Learning|Supervised Learning]]
+- [[Unsupervised Learning]]
+- [[Reinforcement Learning]]
+- 
