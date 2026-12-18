@@ -45,4 +45,11 @@ Take multiple different subsets of data and train different models and find whic
 
 ## Embedded Methods
 
+Instead of removing some feature - we combine some features to reduce no. of features without removing the information they are providing to model.
+
+### L1 Regression - Lasso
+### L2 Regression - Ridge
+
+### Elastic Net
+### Feature Selection using models (Decision Tree, Random Forest, Gradient Boost, XGBoost)
 ## Hybrid Methods
