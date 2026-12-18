@@ -12,6 +12,6 @@ This is the most used concept in the training of Modern AI models.
 Types of Supervised Learning models
 - [[Classification models|classification]]
 - [[Regression models|Regression]]
-- 
+
 
 
